@@ -1,0 +1,38 @@
+# Private project materials
+.local/
+AGENTS.md
+*.pdf
+
+# Local Python environments
+.venv/
+venv/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# Local IDE configuration
+.vscode/
+.idea/
+
+# Generated application outputs
+outputs/
+
+# Private AI assistant configuration
+.claude/
+.codex/
+CLAUDE.md
+CLAUDE.local.md
