@@ -1,0 +1,27 @@
+{
+  "materialy": "Stal nierdzewna AISI 316L (kwasoodporna)",
+  "certyfikaty_standardowe": [
+    "CE",
+    "HACCP",
+    "ISO 22000"
+  ],
+  "certyfikaty_dodatkowe": [
+    "3-A",
+    "EHEDG"
+  ],
+  "dobor_typu_wg_branzy": {
+    "plytowy": {
+      "zastosowanie": "mleko, śmietanka, serwatka, soki klarowne",
+      "uwagi": "Płyny o niskiej lepkości; standardowa pasteryzacja mleka HTST ok. 72-75°C przez 15-20 s"
+    },
+    "rurowy": {
+      "zastosowanie": "soki z miąższem, nektary, przeciery, jogurty pitne, sosy",
+      "uwagi": "Produkty gęste, lepkie lub z cząstkami stałymi"
+    },
+    "tunelowy": {
+      "zastosowanie": "piwo w butelkach i puszkach, cydr, napoje gazowane",
+      "uwagi": "Produkty rozlane w opakowaniach końcowych"
+    }
+  },
+  "higiena": "Dla pracy ciągłej zaleca się automatyczny system mycia CIP (OPT-CIP)."
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "option_id": "OPT-CIP",
+    "name": "Automatyczny system mycia CIP",
+    "description": "Zintegrowany moduł mycia w obiegu zamkniętym z dozowaniem detergentów",
+    "price_net_pln": 28000.0
+  },
+  {
+    "option_id": "OPT-MONTAZ",
+    "name": "Montaż i uruchomienie u klienta",
+    "description": "Transport, podłączenie hydrauliczne/elektryczne oraz rozruch próbny",
+    "price_net_pln": 18000.0
+  },
+  {
+    "option_id": "OPT-GWAR3",
+    "name": "Rozszerzona gwarancja 36 miesięcy",
+    "description": "Wydłużenie ochrony gwarancyjnej z 12 do 36 miesięcy z priorytetem serwisu",
+    "price_net_pln": 15000.0
+  },
+  {
+    "option_id": "OPT-PLC",
+    "name": "Panel zdalnego monitoringu SCADA/IoT",
+    "description": "Dostęp do wykresów temperatur i alarmów z poziomu przeglądarki",
+    "price_net_pln": 12500.0
+  },
+  {
+    "option_id": "OPT-HOMO",
+    "name": "Przygotowanie pod homogenizator",
+    "description": "Dodatkowa sekcja przyłączy i wzmocniona pompa zasilająca",
+    "price_net_pln": 9500.0
+  },
+  {
+    "option_id": "OPT-SZKOL",
+    "name": "Szkolenie personelu (1 dzień)",
+    "description": "Przeszkolenie operatorów z obsługi, BHP i procedur HACCP",
+    "price_net_pln": 4500.0
+  }
+]

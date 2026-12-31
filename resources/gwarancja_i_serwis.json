@@ -1,0 +1,24 @@
+{
+  "gwarancja": {
+    "standardowa_miesiace": 12,
+    "max_od_dostawy_miesiace": 15,
+    "rozszerzona_opcja_id": "OPT-GWAR3",
+    "rozszerzona_miesiace": 36
+  },
+  "czas_reakcji_serwisu_godziny": {
+    "standard": {
+      "zdalna": 24,
+      "przyjazd_technika": 72
+    },
+    "rozszerzona": {
+      "zdalna": 4,
+      "przyjazd_technika": 24
+    }
+  },
+  "procedura_opoznienia": {
+    "czestotliwosc_aktualizacji_godziny": 48,
+    "email": "serwis@thermopast-solutions.example",
+    "telefon": "DEMO — brak numeru",
+    "godziny_pracy": "pon.-pt., 8:00-16:00"
+  }
+}

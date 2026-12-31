@@ -1,0 +1,18 @@
+{
+  "firma": "ThermoPast Solutions",
+  "rabaty_ilosciowe": {
+    "1_szt": 0.0,
+    "2_do_3_szt": 0.05,
+    "4_i_wiecej_szt": 0.1
+  },
+  "rabaty_dodatkowe": {
+    "staly_klient_bonus": 0.03,
+    "pakiet_opcji_min_ilosc": 3,
+    "pakiet_opcji_rabat": 0.1
+  },
+  "warunki": {
+    "waluta": "PLN",
+    "vat": 0.23,
+    "maksymalny_rabat_bez_zgody_dyrektora": 0.13
+  }
+}

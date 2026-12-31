@@ -1,0 +1,134 @@
+[
+  {
+    "id": "PAST-P-1000",
+    "name": "ThermoFlow Plate 1000",
+    "type": "płytowy",
+    "capacity_l_h": 1000,
+    "price_net_pln": 85000.0,
+    "stock_qty": 3,
+    "lead_time_days": 5,
+    "certifications": "CE, HACCP, ISO 22000",
+    "recommended_for": "mleko, maślanka, soki klarowne"
+  },
+  {
+    "id": "PAST-P-3000",
+    "name": "ThermoFlow Plate 3000",
+    "type": "płytowy",
+    "capacity_l_h": 3000,
+    "price_net_pln": 145000.0,
+    "stock_qty": 2,
+    "lead_time_days": 7,
+    "certifications": "CE, HACCP, ISO 22000",
+    "recommended_for": "mleko, śmietanka, piwo"
+  },
+  {
+    "id": "PAST-P-5000",
+    "name": "ThermoFlow Plate 5000",
+    "type": "płytowy",
+    "capacity_l_h": 5000,
+    "price_net_pln": 210000.0,
+    "stock_qty": 1,
+    "lead_time_days": 10,
+    "certifications": "CE, HACCP, ISO 22000, 3-A",
+    "recommended_for": "mleko, serwatka, napoje mleczne"
+  },
+  {
+    "id": "PAST-P-10000",
+    "name": "ThermoFlow Plate 10000 Pro",
+    "type": "płytowy",
+    "capacity_l_h": 10000,
+    "price_net_pln": 340000.0,
+    "stock_qty": 0,
+    "lead_time_days": 35,
+    "certifications": "CE, HACCP, ISO 22000, 3-A",
+    "recommended_for": "duże mleczarnie, linie ciągłe"
+  },
+  {
+    "id": "PAST-R-1500",
+    "name": "TubeGuard 1500",
+    "type": "rurowy",
+    "capacity_l_h": 1500,
+    "price_net_pln": 120000.0,
+    "stock_qty": 2,
+    "lead_time_days": 7,
+    "certifications": "CE, HACCP, ISO 22000",
+    "recommended_for": "soki z miąższem, nektary"
+  },
+  {
+    "id": "PAST-R-3000",
+    "name": "TubeGuard 3000",
+    "type": "rurowy",
+    "capacity_l_h": 3000,
+    "price_net_pln": 195000.0,
+    "stock_qty": 0,
+    "lead_time_days": 28,
+    "certifications": "CE, HACCP, ISO 22000",
+    "recommended_for": "przeciery, jogurty pitne, sosy"
+  },
+  {
+    "id": "PAST-R-6000",
+    "name": "TubeGuard 6000 Max",
+    "type": "rurowy",
+    "capacity_l_h": 6000,
+    "price_net_pln": 295000.0,
+    "stock_qty": 1,
+    "lead_time_days": 14,
+    "certifications": "CE, HACCP, ISO 22000, EHEDG",
+    "recommended_for": "produkty gęste i lepkie, przeciery owocowe"
+  },
+  {
+    "id": "PAST-R-8000",
+    "name": "TubeGuard 8000 Industrial",
+    "type": "rurowy",
+    "capacity_l_h": 8000,
+    "price_net_pln": 380000.0,
+    "stock_qty": 0,
+    "lead_time_days": 45,
+    "certifications": "CE, HACCP, ISO 22000, EHEDG",
+    "recommended_for": "zakłady przetwórstwa warzyw i owoców"
+  },
+  {
+    "id": "PAST-T-2000",
+    "name": "TunnelPure 2000 Compact",
+    "type": "tunelowy",
+    "capacity_l_h": 2000,
+    "price_net_pln": 230000.0,
+    "stock_qty": 1,
+    "lead_time_days": 14,
+    "certifications": "CE, HACCP, ISO 22000",
+    "recommended_for": "piwo rzemieślnicze w butelkach i puszkach"
+  },
+  {
+    "id": "PAST-T-5000",
+    "name": "TunnelPure 5000",
+    "type": "tunelowy",
+    "capacity_l_h": 5000,
+    "price_net_pln": 390000.0,
+    "stock_qty": 0,
+    "lead_time_days": 42,
+    "certifications": "CE, HACCP, ISO 22000",
+    "recommended_for": "napoje gazowane, cydr, piwo"
+  },
+  {
+    "id": "PAST-T-10000",
+    "name": "TunnelPure 10000 HighLine",
+    "type": "tunelowy",
+    "capacity_l_h": 10000,
+    "price_net_pln": 620000.0,
+    "stock_qty": 0,
+    "lead_time_days": 60,
+    "certifications": "CE, HACCP, ISO 22000",
+    "recommended_for": "duże browary i rozlewnie"
+  },
+  {
+    "id": "PAST-P-500",
+    "name": "ThermoFlow MiniLab 500",
+    "type": "płytowy",
+    "capacity_l_h": 500,
+    "price_net_pln": 58000.0,
+    "stock_qty": 4,
+    "lead_time_days": 3,
+    "certifications": "CE, HACCP",
+    "recommended_for": "małe serowarnie, działy R&D"
+  }
+]
